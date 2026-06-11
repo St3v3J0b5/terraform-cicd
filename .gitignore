@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+terraform.tfstate*
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Local
+*.pem
+*.key
+*.log
+*.zip
+
+# IDE
+.vscode/
+.idea/
