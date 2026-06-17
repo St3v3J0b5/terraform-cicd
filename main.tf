@@ -76,9 +76,9 @@ resource "aws_s3_object" "index" {
 }
 
 output "website_url" {
-  value = aws_s3_bucket_website_configuration.website.website_endpoint
+  value = "http://${aws_s3_bucket.website.bucket}.s3-website-us-east-1.amazonaws.com"
 }
 
 output "bucket_name" {
-  value = aws_s3_bucket.website.id
+  value = aws_s3_bucket.website.bucket
 }

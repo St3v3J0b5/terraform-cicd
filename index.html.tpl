@@ -56,3 +56,4 @@
     </div>
 </body>
 </html>
+<p>🚀 Déployé avec succès via CI/CD !</p>
